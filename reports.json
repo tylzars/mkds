@@ -1,0 +1,11 @@
+{
+  "commit": "5e1c95e832c851e36d7dce5ebbdfd955fb0d2610",
+  "versions": {
+    "AMCE": {
+      "report": "usa/report.json"
+    },
+    "AMCP": {
+      "report": "eur/report.json"
+    }
+  }
+}
